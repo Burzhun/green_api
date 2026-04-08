@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GREEN API</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-panel">
+        <input type="text" autocomplete="on" id="idInstance" placeholder="idInstance" />
+        <input type="text" autocomplete="on" id="apiTokenInstance" placeholder="ApiTokenInstance" />
+
+        <hr class="divider" />
+
+        <button onclick="getSettings()">getSettings</button>
+        <button onclick="getStateInstance()">getStateInstance</button>
+
+        <hr class="divider" />
+
+        <input type="text" id="phoneNumber" autocomplete="on" placeholder="7777234567" />
+        <textarea id="messageText" autocomplete="on" placeholder="Hello World!"></textarea>
+        <button onclick="sendMessage()">sendMessage</button>
+
+        <hr class="divider" />
+
+        <input type="text" autocomplete="on" id="phoneNumberFile" placeholder="7777234567" />
+        <input type="text" autocomplete="on" id="fileUrl" placeholder="https://my.site.com/img/horse.png" />
+        <button onclick="sendFileByUrl()">sendFileByUrl</button>
+      </div>
+
+      <div class="response-panel">
+        <label>Ответ:</label>
+        <div class="response-box" id="responseBox"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
